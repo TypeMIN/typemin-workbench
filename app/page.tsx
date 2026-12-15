@@ -19,6 +19,10 @@ export default function Home() {
           <h2 id="apps-heading">프로젝트</h2>
           <WorkbenchProjectCatalog />
         </section>
+        <p aria-label="제작자 정보" style={{ overflowWrap: "anywhere" }}>
+          제작: @typemin99 · 문의:{" "}
+          <a href="mailto:typemin99@gmail.com">typemin99@gmail.com</a>
+        </p>
       </div>
     </main>
   );
